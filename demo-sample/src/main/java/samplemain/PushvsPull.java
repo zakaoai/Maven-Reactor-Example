@@ -1,4 +1,4 @@
-package com.example.samplemain;
+package samplemain;
 
 import reactor.core.publisher.Flux;
 

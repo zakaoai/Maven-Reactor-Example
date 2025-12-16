@@ -1,4 +1,4 @@
-package com.example.samplemain;
+package samplemain;
 
 import org.reactivestreams.Subscription;
 import reactor.core.publisher.BaseSubscriber;

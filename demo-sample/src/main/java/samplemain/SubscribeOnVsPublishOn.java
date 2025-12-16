@@ -1,4 +1,4 @@
-package com.example.samplemain;
+package samplemain;
 
 import reactor.core.publisher.Mono;
 import reactor.core.scheduler.Schedulers;

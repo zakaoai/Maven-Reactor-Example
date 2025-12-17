@@ -1,4 +1,4 @@
-package samplemain;
+package com.example.samplemain;
 
 import reactor.core.publisher.BufferOverflowStrategy;
 import reactor.core.publisher.Flux;

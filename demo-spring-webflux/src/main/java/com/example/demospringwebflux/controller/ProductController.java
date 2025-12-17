@@ -1,5 +1,7 @@
-package com.example.demospringwebflux;
+package com.example.demospringwebflux.controller;
 
+import com.example.demospringwebflux.dto.ProductDto;
+import com.example.demospringwebflux.service.ProductService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import reactor.core.publisher.Flux;

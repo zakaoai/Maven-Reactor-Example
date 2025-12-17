@@ -1,5 +1,5 @@
 // java
-package samplemain;
+package com.example.samplemain;
 
 import reactor.core.publisher.Mono;
 

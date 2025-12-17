@@ -1,4 +1,4 @@
-package samplemain;
+package com.example.samplemain;
 
 import reactor.core.publisher.Flux;
 import reactor.util.function.Tuple2;

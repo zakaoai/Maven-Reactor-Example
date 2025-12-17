@@ -9,8 +9,8 @@
   <packaging>pom</packaging>
 
   <modules>
-    <module>demo-spring-webflux</module>
     <module>demo-sample</module>
+    <module>demo</module>
   </modules>
 
   <dependencyManagement>
